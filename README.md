@@ -1,8 +1,6 @@
 # Deal Pipeline CRM Lite
 
-<!-- INLINE VIDEO URL -->
-
-[![Preview of the Deal Pipeline CRM Lite dashboard](docs/media/demo-preview.gif)](docs/media/demo.mp4)
+https://github.com/user-attachments/assets/1c009d0e-ef6a-4fa4-a440-d1d741f00320
 
 [▶ Watch the full demo with narration and captions (MP4, 1 min 15 sec)](docs/media/demo.mp4)
 
