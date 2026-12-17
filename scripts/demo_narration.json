@@ -1,0 +1,62 @@
+[
+  {
+    "id": "intro",
+    "action": "title",
+    "narration": "When a business owner calls back, how does the whole team know what happens next?",
+    "caption": "An owner calls back. What happens next?"
+  },
+  {
+    "id": "dashboard",
+    "action": "dashboard",
+    "narration": "We're tracking forty businesses across Australia. Thirty are still active, and two have reached the letter of intent stage.",
+    "caption": "30 active targets, including 2 at the letter of intent stage"
+  },
+  {
+    "id": "flags",
+    "action": "flags",
+    "narration": "Eight tasks are overdue. Three businesses have gone quiet for at least thirty days. That's where I'd start making calls.",
+    "caption": "8 overdue actions and 3 businesses with no recent activity"
+  },
+  {
+    "id": "filter",
+    "action": "filter_pipeline",
+    "narration": "The caller runs a fabrication business near Perth. Filtering by industry takes us from forty businesses down to five.",
+    "caption": "Narrow the list to 5 fabrication businesses"
+  },
+  {
+    "id": "detail",
+    "action": "open_target",
+    "narration": "Here's the business in Bayswater. The notes show we discussed factory capacity at the last meeting. Here's the adviser we can call.",
+    "caption": "Check the last meeting and find the adviser"
+  },
+  {
+    "id": "move",
+    "action": "move_target",
+    "narration": "The owner has replied, so we can move the business from contacted to responded. The history shows when that happened.",
+    "caption": "The stage history records the owner’s response"
+  },
+  {
+    "id": "note",
+    "action": "log_note",
+    "narration": "The owner offered a site visit on Friday. I'll leave a note so the next person knows to confirm the time.",
+    "caption": "Leave a note to confirm the time for Friday"
+  },
+  {
+    "id": "report",
+    "action": "weekly_report",
+    "narration": "For the weekly meeting, partners can see which deals moved forward and what the team needs to do next.",
+    "caption": "Review this week’s changes and upcoming actions"
+  },
+  {
+    "id": "export",
+    "action": "download_excel",
+    "narration": "One click downloads the report to Excel, alongside the full pipeline, financial figures and stage history.",
+    "caption": "Download all 5 sheets in one Excel workbook"
+  },
+  {
+    "id": "outro",
+    "action": "credits",
+    "narration": "Explore the project on GitHub. All the businesses in this example are fictional.",
+    "caption": "Try the sample pipeline offline"
+  }
+]
