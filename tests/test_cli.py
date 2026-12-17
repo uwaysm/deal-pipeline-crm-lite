@@ -1,7 +1,9 @@
 import sys
 from pathlib import Path
+
 import pytest
 from openpyxl import load_workbook
+
 from deal_pipeline.cli import main
 from deal_pipeline.db import connect
 from deal_pipeline.repository import related

@@ -1,6 +1,7 @@
-from pathlib import Path
 from collections.abc import Iterator
+from pathlib import Path
 from sqlite3 import Connection
+
 import pytest
 
 from deal_pipeline.db import connect

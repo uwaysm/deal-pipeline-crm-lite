@@ -1,7 +1,20 @@
 # Deal Pipeline CRM Lite
 
-A SQLite-backed deal pipeline for searchers, with stages, contacts, notes, next actions, a pipeline dashboard and CSV/Excel export.
+An offline SQLite deal tracker with a Streamlit dashboard and weekly CSV and Excel reports in AUD.
 
-See [SPEC.md](SPEC.md) for the requirements and [AGENTS.md](AGENTS.md) for build and test commands.
+## Run with Python 3.11+
 
-MIT licence.
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -e ".[dev]"
+pytest -q
+streamlit run app/streamlit_app.py
+```
+
+The app seeds fictional sample data on first launch. For CLI-only use, run the first command once on an empty database.
+
+```bash
+deal-pipeline init --db data/pipeline.sqlite --seed data/sample/sample_pipeline.csv
+deal-pipeline report --db data/pipeline.sqlite --week 2026-12-14 --out exports/weekly_pipeline.xlsx
+```

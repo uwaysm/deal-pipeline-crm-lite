@@ -1,13 +1,13 @@
-from datetime import date, datetime
-from sqlite3 import Connection
-from pathlib import Path
-from io import BytesIO, StringIO
 import csv
+from datetime import date, datetime
+from io import BytesIO, StringIO
+from pathlib import Path
+from sqlite3 import Connection
 
 import pytest
 from openpyxl import load_workbook
 
-from deal_pipeline.export import csv_bytes, workbook, report_csv
+from deal_pipeline.export import csv_bytes, report_csv, workbook
 from deal_pipeline.reports import snapshot, weekly
 from deal_pipeline.repository import add_action, add_note, add_target, update
 from deal_pipeline.seed import seed

@@ -83,19 +83,19 @@ def insert_target(
 def add_target(
     db: Connection, name: str, *, stage: str = "Sourced", **values: Any
 ) -> int:
-    fields = dict(
-        name=name,
-        industry="Other",
-        state="WA",
-        suburb="Unknown",
-        revenue=0,
-        ebitda=0,
-        asking_price=0,
-        source=SOURCES[0],
-        owner="Unassigned",
-        priority="Medium",
-        date_sourced=date.today(),
-    )
+    fields = {
+        "name": name,
+        "industry": "Other",
+        "state": "WA",
+        "suburb": "Unknown",
+        "revenue": 0,
+        "ebitda": 0,
+        "asking_price": 0,
+        "source": SOURCES[0],
+        "owner": "Unassigned",
+        "priority": "Medium",
+        "date_sourced": date.today(),
+    }
     with db:
         return insert_target(db, fields | values, stage)
 

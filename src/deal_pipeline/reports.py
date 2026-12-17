@@ -1,5 +1,6 @@
 """Date-bounded pipeline metrics and Monday-to-Sunday partner reports."""
 
+import itertools
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 from datetime import date, timedelta
@@ -55,7 +56,7 @@ def snapshot(db: Connection, as_of: date, stale_days: int = 30) -> Snapshot:
         action["overdue"] = not action["done"] and day(action["due_date"]) < as_of
 
     order = stages(db)
-    successor = dict(zip(order, order[1:]))
+    successor = dict(itertools.pairwise(order))
     entered = defaultdict(set)
     converted = defaultdict(set)
     latest = {}
@@ -86,19 +87,19 @@ def snapshot(db: Connection, as_of: date, stale_days: int = 30) -> Snapshot:
         if entered[stage] and stage not in TERMINAL:
             rate = len(converted[stage]) / len(entered[stage])
         summary.append(
-            dict(
-                stage=stage,
-                count=len(group),
-                ebitda=sum(t["ebitda"] for t in group),
-                average_days=round(mean(t["days_in_stage"] for t in group), 1)
+            {
+                "stage": stage,
+                "count": len(group),
+                "ebitda": sum(t["ebitda"] for t in group),
+                "average_days": round(mean(t["days_in_stage"] for t in group), 1)
                 if group
                 else None,
-                next_stage=successor.get(stage) if stage not in TERMINAL else None,
-                conversion=rate,
-            )
+                "next_stage": successor.get(stage) if stage not in TERMINAL else None,
+                "conversion": rate,
+            }
         )
     sources = [
-        dict(source=s, count=n)
+        {"source": s, "count": n}
         for s, n in Counter(t["source"] for t in pipeline).items()
     ]
     return Snapshot(
