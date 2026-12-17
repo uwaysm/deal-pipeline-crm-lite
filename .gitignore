@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.cache/
+exports/
+*.sqlite
+*.db
+.streamlit/secrets.toml
+.DS_Store
