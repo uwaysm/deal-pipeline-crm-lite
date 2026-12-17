@@ -1,0 +1,41 @@
+id,name,industry,state,suburb,revenue,ebitda,asking_price,source,owner,priority,date_sourced,stage
+1,Sample Amberfin Marine,Marine,WA,Perth,1800000,180000,720000,Proprietary outreach,Analyst A,High,2026-11-05,Sourced
+2,Sample Tideleaf Logistics,Logistics,WA,Fremantle,3110000,342100,1368400,Broker,Analyst B,Medium,2026-11-26,Management meeting
+3,Sample Duskrail Fabrication,Fabrication,VIC,Geelong,4420000,530400,2121600,Inbound,Analyst C,Low,2026-11-25,Declined
+4,Sample Flintwood Packaging,Packaging,WA,Welshpool,5730000,744900,2979600,Referral,Analyst A,High,2026-12-02,NDA
+5,Sample Mossbell Engineering,Engineering,QLD,Brisbane,7040000,985600,3942400,Proprietary outreach,Analyst B,Medium,2026-11-11,Due diligence
+6,Sample Saltfern Maintenance,Maintenance,WA,Bunbury,8350000,1252500,5010000,Inbound,Analyst C,Low,2026-12-08,Contacted
+7,Sample Goldquay Recycling,Recycling,NSW,Newcastle,9660000,1545600,6182400,Referral,Analyst A,High,2026-11-17,IOI
+8,Sample Silvergum Hire,Hire,WA,Midland,2470000,419900,1679600,Proprietary outreach,Analyst B,Medium,2026-10-12,Dead
+9,Sample Kitebrook Marine,Marine,SA,Adelaide,3780000,680400,2721600,Broker,Analyst C,Low,2026-11-23,CIM received
+10,Sample Sunbark Logistics,Logistics,WA,Malaga,5090000,967100,3868400,Inbound,Analyst A,High,2026-11-02,Closed
+11,Sample Amberfin Packaging,Packaging,TAS,Hobart,6400000,1280000,5120000,Proprietary outreach,Analyst B,Medium,2026-12-09,Responded
+12,Sample Tideleaf Engineering,Engineering,WA,Osborne Park,7710000,1619100,6476400,Broker,Analyst C,Low,2026-11-26,Management meeting
+13,Sample Duskrail Maintenance,Maintenance,ACT,Canberra,9020000,1984400,7937600,Inbound,Analyst A,High,2026-12-15,Sourced
+14,Sample Flintwood Recycling,Recycling,NT,Darwin,1830000,183000,732000,Referral,Analyst B,Medium,2026-11-24,Management meeting
+15,Sample Mossbell Hire,Hire,WA,Joondalup,3140000,345400,1381600,Proprietary outreach,Analyst C,Low,2026-10-16,Declined
+16,Sample Saltfern Marine,Marine,WA,Karratha,4450000,534000,2136000,Inbound,Analyst A,High,2026-11-30,NDA
+17,Sample Goldquay Logistics,Logistics,NSW,Sydney,5760000,748800,2995200,Referral,Analyst B,Medium,2026-11-09,Due diligence
+18,Sample Silvergum Fabrication,Fabrication,WA,Bayswater,7070000,989800,3959200,Proprietary outreach,Analyst C,Low,2026-12-06,Contacted
+19,Sample Kitebrook Packaging,Packaging,VIC,Melbourne,8380000,1257000,5028000,Broker,Analyst A,High,2026-11-15,IOI
+20,Sample Sunbark Engineering,Engineering,WA,Canning Vale,9690000,1550400,6201600,Inbound,Analyst B,Medium,2026-11-14,Dead
+21,Sample Amberfin Recycling,Recycling,WA,Perth,2500000,425000,1700000,Proprietary outreach,Analyst C,Low,2026-12-01,CIM received
+22,Sample Tideleaf Hire,Hire,WA,Fremantle,3810000,685800,2743200,Broker,Analyst A,High,2026-09-30,Closed
+23,Sample Duskrail Marine,Marine,VIC,Geelong,5120000,972800,3891200,Inbound,Analyst B,Medium,2026-12-07,Responded
+24,Sample Flintwood Logistics,Logistics,WA,Welshpool,6430000,1286000,5144000,Referral,Analyst C,Low,2026-11-16,LOI
+25,Sample Mossbell Fabrication,Fabrication,QLD,Brisbane,7740000,1625400,6501600,Proprietary outreach,Analyst A,High,2026-12-13,Sourced
+26,Sample Saltfern Packaging,Packaging,WA,Bunbury,9050000,1991000,7964000,Inbound,Analyst B,Medium,2026-11-22,Management meeting
+27,Sample Goldquay Engineering,Engineering,NSW,Newcastle,1860000,186000,744000,Referral,Analyst C,Low,2026-11-21,Declined
+28,Sample Silvergum Maintenance,Maintenance,WA,Midland,3170000,348700,1394800,Proprietary outreach,Analyst A,High,2026-11-28,NDA
+29,Sample Kitebrook Recycling,Recycling,SA,Adelaide,4480000,537600,2150400,Broker,Analyst B,Medium,2026-10-04,Due diligence
+30,Sample Sunbark Hire,Hire,WA,Malaga,5790000,752700,3010800,Inbound,Analyst C,Low,2026-12-04,Contacted
+31,Sample Amberfin Logistics,Logistics,TAS,Hobart,7100000,994000,3976000,Proprietary outreach,Analyst A,High,2026-11-23,IOI
+32,Sample Tideleaf Fabrication,Fabrication,WA,Osborne Park,8410000,1261500,5046000,Broker,Analyst B,Medium,2026-11-22,Dead
+33,Sample Duskrail Packaging,Packaging,ACT,Canberra,9720000,1555200,6220800,Inbound,Analyst C,Low,2026-11-29,CIM received
+34,Sample Flintwood Engineering,Engineering,NT,Darwin,2530000,430100,1720400,Referral,Analyst A,High,2026-11-08,Closed
+35,Sample Mossbell Maintenance,Maintenance,WA,Joondalup,3840000,691200,2764800,Proprietary outreach,Analyst B,Medium,2026-12-05,Responded
+36,Sample Saltfern Recycling,Recycling,WA,Karratha,5150000,978500,3914000,Inbound,Analyst C,Low,2026-10-08,LOI
+37,Sample Goldquay Hire,Hire,NSW,Sydney,6460000,1292000,5168000,Referral,Analyst A,High,2026-12-11,Sourced
+38,Sample Silvergum Marine,Marine,WA,Bayswater,7770000,1631700,6526800,Proprietary outreach,Analyst B,Medium,2026-11-20,Management meeting
+39,Sample Kitebrook Logistics,Logistics,VIC,Melbourne,9080000,1997600,7990400,Broker,Analyst C,Low,2026-11-19,Declined
+40,Sample Sunbark Fabrication,Fabrication,WA,Canning Vale,1890000,189000,756000,Inbound,Analyst A,High,2026-11-26,NDA
